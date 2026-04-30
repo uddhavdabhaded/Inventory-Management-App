@@ -2,14 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class AppColors {
-  // Primary Colors
   static const Color primaryBlue = Color(0xFF1565C0);
   static const Color lightBlue = Color(0xFF42A5F5);
   static const Color accentBlue = Color(0xFF0D47A1);
   static const Color skyBlue = Color(0xFFE3F2FD);
   static const Color deepBlue = Color(0xFF0A2463);
 
-  // Neutral Colors
   static const Color white = Color(0xFFFFFFFF);
   static const Color offWhite = Color(0xFFF8FAFF);
   static const Color lightGrey = Color(0xFFF1F5F9);
@@ -17,7 +15,6 @@ class AppColors {
   static const Color darkGrey = Color(0xFF475569);
   static const Color textDark = Color(0xFF1E293B);
 
-  // Gradient
   static const LinearGradient primaryGradient = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
@@ -30,7 +27,6 @@ class AppColors {
     colors: [deepBlue, primaryBlue],
   );
 
-  // Status Colors
   static const Color success = Color(0xFF10B981);
   static const Color error = Color(0xFFEF4444);
   static const Color warning = Color(0xFFF59E0B);

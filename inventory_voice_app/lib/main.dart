@@ -14,13 +14,11 @@ import 'presentation/screens/home_screen.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Set preferred orientations
   await SystemChrome.setPreferredOrientations([
     DeviceOrientation.portraitUp,
     DeviceOrientation.portraitDown,
   ]);
 
-  // Set system UI overlay style
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(
       statusBarColor: Colors.transparent,
@@ -28,15 +26,12 @@ void main() async {
     ),
   );
 
-  // Initialize Hive
   await Hive.initFlutter();
 
-  // Register Hive Adapters
   if (!Hive.isAdapterRegistered(0)) {
     Hive.registerAdapter(ItemModelAdapter());
   }
 
-  // Open Hive Box
   await Hive.openBox<ItemModel>('inventory');
 
   runApp(const MyApp());

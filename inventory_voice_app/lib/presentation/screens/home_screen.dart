@@ -317,7 +317,6 @@ class _HomeCardState extends State<_HomeCard>
                     ],
                   ),
                 ),
-                // Arrow icon
                 Positioned(
                   right: 24,
                   bottom: 24,

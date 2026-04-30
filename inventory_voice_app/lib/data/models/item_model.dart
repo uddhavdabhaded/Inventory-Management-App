@@ -1,11 +1,7 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
 
-// **************************************************************************
-// TypeAdapterGenerator
-// **************************************************************************
 
 import 'package:hive/hive.dart';
-import 'item_model.dart';
+
 
 part 'item_model.g.dart';
 
