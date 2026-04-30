@@ -1,11 +1,4 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
-
 part of 'item_model.dart';
-
-// **************************************************************************
-// TypeAdapterGenerator
-// **************************************************************************
-
 class ItemModelAdapter extends TypeAdapter<ItemModel> {
   @override
   final int typeId = 0;

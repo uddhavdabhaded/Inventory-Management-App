@@ -127,7 +127,6 @@ class _EstimateScreenState extends State<EstimateScreen>
 
     return Column(
       children: [
-        // Decorative header
         Container(
           width: double.infinity,
           padding: const EdgeInsets.all(20),
@@ -166,7 +165,6 @@ class _EstimateScreenState extends State<EstimateScreen>
           ),
         ),
         const SizedBox(height: 40),
-        // Mic button with pulse animation
         GestureDetector(
           onTap: () {
             if (isListening) {
@@ -178,7 +176,6 @@ class _EstimateScreenState extends State<EstimateScreen>
           child: Stack(
             alignment: Alignment.center,
             children: [
-              // Outer pulse rings
               if (isListening) ...[
                 AnimatedBuilder(
                   animation: _pulseAnimation,
@@ -212,7 +209,6 @@ class _EstimateScreenState extends State<EstimateScreen>
                     );
                   },
                 ),
-                // Rotating border
                 AnimatedBuilder(
                   animation: _rotateController,
                   builder: (context, child) {
@@ -236,7 +232,6 @@ class _EstimateScreenState extends State<EstimateScreen>
                   },
                 ),
               ],
-              // Main mic button
               AnimatedContainer(
                 duration: const Duration(milliseconds: 300),
                 width: 120,

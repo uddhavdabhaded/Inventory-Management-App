@@ -80,7 +80,6 @@ class _AddItemScreenState extends State<AddItemScreen>
     return BlocListener<InventoryBloc, InventoryState>(
       listener: (context, state) {
         if (state is ItemAdded) {
-          // Already handled above
         }
       },
       child: Scaffold(
