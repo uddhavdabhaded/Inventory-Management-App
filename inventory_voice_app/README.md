@@ -1,4 +1,4 @@
-# 📦 InvenVoice — Inventory & Voice Search App
+# 📦 Inventory Management — Inventory & Voice Search App
 
 A modern Flutter application for managing inventory with voice-powered search. Built with **BLoC** state management, **Hive** local storage, and **Speech-to-Text** voice recognition.
 

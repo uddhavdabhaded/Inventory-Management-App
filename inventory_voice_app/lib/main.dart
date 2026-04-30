@@ -62,7 +62,7 @@ class MyApp extends StatelessWidget {
           ),
         ],
         child: MaterialApp(
-          title: 'InvenVoice',
+          title: 'Inventory Management',
           debugShowCheckedModeBanner: false,
           theme: AppTheme.lightTheme,
           home: const HomeScreen(),
